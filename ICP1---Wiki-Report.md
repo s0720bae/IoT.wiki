@@ -19,7 +19,9 @@ Imitate a traffic light using LEDs, cables, and Arduino.
 
 ### Approaches/ Methods:
 1)Following given guidelines to achieve the main objective.
+
 2)We changed the order in which LEDs will light first and then the pattern of the lighting.
+
 3)Increase the delay time up to 500 instead 250.
 
 ### Workflow:
