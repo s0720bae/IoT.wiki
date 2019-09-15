@@ -29,6 +29,7 @@ We changed nothing in the codes on Arduino for the led and Bluetooth to work.
 First we connected both the LED LIGHT and Bluetooth device to the circuit. Also, started to build our app using MIT website then we download it to one of our smartphones. We had some difficulty identify our Bluetooth to work and controlling led light, we had to disconnect the pin0 and reconnected again to make it work, but we were missing library code also to make sure that we can run the app. Eventually we were able to complete the task.
 
 ### Circuit Diagram:
+![](https://github.com/s0720bae/IoT/blob/master/BluetoothLED/Documentation/diagram.pdf)
 ![](https://github.com/s0720bae/IoT/blob/master/BluetoothLED/Documentation/AppImage1.png)
 ![](https://github.com/s0720bae/IoT/blob/master/BluetoothLED/Documentation/AppImage2.png)
 ![](https://github.com/s0720bae/IoT/blob/master/BluetoothLED/Documentation/Code.png)
