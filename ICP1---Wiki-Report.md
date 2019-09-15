@@ -28,8 +28,9 @@ Imitate a traffic light using LEDs, cables, and Arduino.
 Initially, we got the cable connections wrong. After we pushed the code to troubleshoot the connection, we found out that the connection wasn’t connected in the correct way. Next, we changed the connection and adjusted the code to work as traffic light.
 
 ### Circuit Diagram:
-![](https://github.com/s0720bae/IoT/blob/master/ICP1/Documentation/ICPImage.png)
-
+![](https://github.com/s0720bae/IoT/blob/master/TrafficSignal/Documentation/ICPImage.png)
+![](https://github.com/s0720bae/IoT/blob/master/TrafficSignal/Documentation/ICPimage1.png)
+![](https://github.com/s0720bae/IoT/blob/master/TrafficSignal/Documentation/ICPimage2.png)
 	 
 ### Parameters:
 We changed the code and added a pattern to the lights and increased the delay time.
