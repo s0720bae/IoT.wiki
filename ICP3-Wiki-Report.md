@@ -39,10 +39,10 @@ We changed codes on Arduino for the sensors and also to integrate all of the mod
 First we connected both the LCD monitor and Wi-Fi to the circuit. Also, started to connect all sensors in order. After getting the correct connections, Wi-Fi was connected in wrong input. We had some difficulty integrating all modules to work in one code in order to display it on thingspeak .
 
 ### Circuit Diagram:
-![](https://github.com/s0720bae/IoT/blob/master/ICP3/Documentation/20190906_111512.jpg)
-![](https://github.com/s0720bae/IoT/blob/master/ICP3/Documentation/20190906_111520.jpg)
-![](https://github.com/s0720bae/IoT/blob/master/ICP3/Documentation/20190906_115925.jpg)
-![](https://github.com/s0720bae/IoT/blob/master/ICP3/Documentation/Weather_Station%20graphs.png)
+![](https://github.com/s0720bae/IoT/blob/master/WeatherStation/Documentation/20190906_111512.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/WeatherStation/Documentation/20190906_111520.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/WeatherStation/Documentation/20190906_115925.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/WeatherStation/Documentation/Weather_Station%20graphs.png)
 
 ### Parameters: 
 LCD prints sensor results 
