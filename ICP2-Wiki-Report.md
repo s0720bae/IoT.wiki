@@ -22,9 +22,10 @@ Last we connected LEDs that would light within certain bpm ranges.
 First we connected both the lcd and heartbeat monitor through trial and error. After getting the correct connections. Wi-Fi connection was made through a hotspot, after which we used the thingspeak API to transmit data into a channel. Last we integrated ICP1 to light an LED to correspond with certain bpm values.
 
 ### Circuit Diagram:
-![](https://github.com/s0720bae/IoT/blob/master/ICP2/Documentation/20190902_115616.jpg)
-
-![](https://github.com/s0720bae/IoT/blob/master/ICP2/Documentation/20190902_115625.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/BPM_Monitor/Documentation/20190902_115616.jpg)
+![](shttps://github.com/s0720bae/IoT/blob/master/BPM_Monitor/Documentation/20190902_115625.jpg)
+### Source
+![](https://github.com/s0720bae/IoT/blob/master/BPM_Monitor/Documentation/image.png)
 
 ### Parameters:
 LCD prints Group 1 on setup
