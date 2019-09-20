@@ -27,7 +27,7 @@ Signed up for api key on Openweathermap and twitter, then copy the keys to Openw
 Deployed the flow, inject, and then checked both twitter and the email.
 
 ### Flow Diagram:
-![](https://github.com/s0720bae/IoT/blob/master/WeatherTweeter/Documentation/Screen%20Shot%202019-09-20%20at%2012.52.37%20PM.png)
+![](https://github.com/s0720bae/IoT/blob/master/WeatherTweeter/Documentation/Screen%20Shot%202019-09-20%20at%204.15.42%20PM.png)
 
 ### Parameters:
 Wrote function that would extract our weather data. 
