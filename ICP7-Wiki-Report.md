@@ -1,6 +1,3 @@
-# IoT Wiki
-## ICP 7
-
 ### Github:
 * Github.com/AnthonyYos/IoT
 * github.com/aaackc
