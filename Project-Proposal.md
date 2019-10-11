@@ -2,7 +2,6 @@
 
 ### Team Members:
 * Daniel Bae
-* Michael Bae
 * Anthony Yos
 * Abbas Alshaikh
 * Ali Ahmed Alyami
