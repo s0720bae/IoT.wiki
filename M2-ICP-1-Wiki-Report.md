@@ -34,3 +34,6 @@ Conclusion:
 Created a slow and basic object detection that can classify a subset of objects from the coco data set. Saw the basics of how object detection and classification works.   
 
 
+![](https://github.com/s0720bae/IoT/blob/master/ImageDetection/Documentation/Person%20and%20phone.png)
+![](https://github.com/s0720bae/IoT/blob/master/ImageDetection/Documentation/dog.png)
+![](https://github.com/s0720bae/IoT/blob/master/ImageDetection/Documentation/remote.png)
