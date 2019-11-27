@@ -19,15 +19,12 @@ Create functions for car movement and sonar distance.
 Implemented bluetooth functionality and tested user input for each direction.
 Tested for automatic car movement if obstacle in front is close by.
 
-Circuit Diagram:
+### Circuit Diagram:
 ![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/Car%20circuit.jpg)
 
-Parameters:
-
+### Parameters:
 Function that changes wheel speed based on user input. 
-
 Function that finds the distance of objects in front of sonar. 
-
 User input for movement   
 
 ![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/backward%20and%20turn%20functions.png)
@@ -37,10 +34,10 @@ User input for movement
 ![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/App.jpg)
 ![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/App%20inventor%20blocks.png)
 
-Evaluation & Discussion:
+### Evaluation & Discussion:
 
 ICP was rather straight forward. Some things that helped with the car was having another group's built already for reference when building ours, as well as following a tutorial on getting the motor connections wired properly and how basic movement works. Other tutorials helped with getting the sonar connected, and referencing previous ICPs helped with the bluetooth and app inventor.
 
-Conclusion:
+### Conclusion:
 
 Created make a basic arudino-based user-controlled car, that can automatically move back if it detects a nearby object in front of it.
