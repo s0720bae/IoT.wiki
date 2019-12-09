@@ -29,6 +29,6 @@ Difficult task to do as the group's knowledge of machine learning isn't that gre
 Created a slow and basic object detection that can classify a subset of objects from the coco data set. Saw the basics of how object detection and classification works.   
 
 
-![](https://github.com/s0720bae/IoT/blob/master/ImageDetection/Documentation/Person%20and%20phone.png)
-![](https://github.com/s0720bae/IoT/blob/master/ImageDetection/Documentation/dog.png)
-![](https://github.com/s0720bae/IoT/blob/master/ImageDetection/Documentation/remote.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP1/Documentation/Person%20and%20phone.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP1/Documentation/dog.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP1/Documentation/remote.png)
