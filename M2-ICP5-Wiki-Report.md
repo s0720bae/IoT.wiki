@@ -20,19 +20,17 @@ Implemented bluetooth functionality and tested user input for each direction.
 Tested for automatic car movement if obstacle in front is close by.
 
 ### Circuit Diagram:
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/Car%20circuit.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP5/Documentation/Car%20circuit.jpg)
 
 ### Parameters:
 Function that changes wheel speed based on user input. 
 Function that finds the distance of objects in front of sonar. 
 User input for movement   
-
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/backward%20and%20turn%20functions.png)
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/forward%20and%20stop%20functions.png)
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/forward%20and%20stop%20functions.png)
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/Bluetooth%20actions.png)
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/App.jpg)
-![](https://github.com/s0720bae/IoT/blob/master/RCCarMotionSensor/Documentation/App%20inventor%20blocks.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP5/Documentation/App%20inventor%20blocks.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP5/Documentation/App.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP5/Documentation/Bluetooth%20actions.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP5/Documentation/backward%20and%20turn%20functions.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP5/Documentation/forward%20and%20stop%20functions.png)
 
 ### Evaluation & Discussion:
 
