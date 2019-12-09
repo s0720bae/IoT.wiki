@@ -20,10 +20,9 @@ Connect camera to raspberry
 Change script for personal use case
 
 ### Raspberry Diagram:
-
-![](https://github.com/s0720bae/IoT/blob/master/RoboticsICP3/Documentation/Raspberry%20pi.jpg)
-![](https://github.com/s0720bae/IoT/blob/master/RoboticsICP3/Documentation/Script.png)
-![](https://github.com/s0720bae/IoT/blob/master/RoboticsICP3/Documentation/Twitter%20msg.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP3/Documentation/Raspberry%20pi.jpg)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP3/Documentation/Script.png)
+![](https://github.com/s0720bae/IoT/blob/master/Module2/ICP3/Documentation/Twitter%20msg.png)
 
 ### Parameters:
 Added api keys to existing script
